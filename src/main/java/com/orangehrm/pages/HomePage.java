@@ -54,7 +54,7 @@ public class HomePage {
 
     //Verify employee's first and middle name
     // sa nu uit sa readaug String emplFirstAndMiddleNameFromDB la param
-    public boolean verifyEmployeeFirstAndMiddleName(String expected) {
+    public boolean verifyEmployeeFirstAndMiddleName(String expected) throws InterruptedException {
         String actual = actionDriver.getText(emplFirstAndMiddleName);
 
         System.out.println("DB expected raw: >" + expected + "<");

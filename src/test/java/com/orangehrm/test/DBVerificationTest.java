@@ -25,7 +25,7 @@ public class DBVerificationTest extends BaseClass{
     }
 
     @Test(dataProvider="EmployeeVerificationDB", dataProviderClass = DataProviders.class)
-    public void verifyEmployeeNameFromDB(String emplID, String empName) throws IOException {
+    public void verifyEmployeeNameFromDB(String emplID, String empName) throws IOException, InterruptedException {
 
 //        SoftAssert softAssert = new SoftAssert(); //not thread safe only like this -- implementing threadlocal in baseclass
         SoftAssert softAssert = getSoftAssert();

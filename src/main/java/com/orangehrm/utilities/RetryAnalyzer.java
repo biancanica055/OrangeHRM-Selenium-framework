@@ -10,10 +10,16 @@ public class RetryAnalyzer implements IRetryAnalyzer{
 
     @Override
     public boolean retry(ITestResult result) {
-        if(retryCount<maxRetryCount){
+        if (retryCount < maxRetryCount) {
             retryCount++;
-            return true; //retry the test
+            try {
+                // delay de 3 secunde intre reîncercări
+                Thread.sleep(3000);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+            }
+            return true;
         }
-        return false; //won't execute the case again
+        return false;
     }
 }
