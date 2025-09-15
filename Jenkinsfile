@@ -48,7 +48,8 @@ pipeline {
             cleanWs()
 
             // Archive ExtentReport HTML files as artifacts
-            archiveArtifacts artifacts: '**/src/test/resources/ExtentReport/*.html', fingerprint: true
+            archiveArtifacts artifacts: 'src/test/resources/ExtentReport/*.html', fingerprint: true, allowEmptyArchive: true
+
 
             // Publish ExtentSpark report even if build/test fails
             publishHTML(target: [
