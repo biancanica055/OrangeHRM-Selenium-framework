@@ -9,6 +9,7 @@ public class DummyClass extends BaseClass {
         @Test
         public void dummyTest(){
            // ExtentManager.startTest("DummyTest1 Test");
+            //Skipped
             String title = getDriver().getTitle();
             ExtentManager.logStep("Verifying title.");
             assert title.equals("OrangeHRM"):"Test Failed, title is not matching";
