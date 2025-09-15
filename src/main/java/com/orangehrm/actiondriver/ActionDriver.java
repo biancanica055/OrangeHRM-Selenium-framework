@@ -66,18 +66,34 @@ public class ActionDriver {
         }
     }
 
-    //method to get text from an input field
-    public String getText(By by) {
+    // wait for element text to be populated (not empty)
+    public void waitForTextToBePopulated(By by, int timeoutSec) {
         try {
-            waitForTheElementToBeVisible(by);
-            applyBorder(by,"green");
+            new WebDriverWait(driver, Duration.ofSeconds(timeoutSec))
+                    .until(d -> {
+                        String text = d.findElement(by).getText();
+                        return text != null && !text.trim().isEmpty();
+                    });
+            applyBorder(by, "green");
+            Logger.info("Text is populated for element: " + getElementDescription(by));
+        } catch (Exception e) {
+            applyBorder(by, "red");
+            Logger.error("Text not populated for element: " + getElementDescription(by) + " - " + e.getMessage());
+        }
+    }
+
+    // updated getText with wait
+    public String getText(By by, int timeoutSec) {
+        try {
+            waitForTextToBePopulated(by, timeoutSec);
             return driver.findElement(by).getText();
         } catch (Exception e) {
             applyBorder(by,"red");
-            Logger.error("Unable to get the text: " + e.getMessage());
+            Logger.error("Unable to get text: " + e.getMessage());
             return "";
         }
     }
+
 
     public boolean compareText(By by, String expectedText) {
         try {

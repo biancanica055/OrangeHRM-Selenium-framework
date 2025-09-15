@@ -6954,3 +6954,231 @@ User R...
 2025-09-12 15:10:11 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with class named: oxd-table
 2025-09-12 15:10:11 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Element is displayed: Element with class named: oxd-table
 2025-09-12 15:10:12 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver instance is closed.
+2025-09-15 17:10:12 [main] INFO  BaseClass - config.properties file loaded
+2025-09-15 17:10:14 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Chrome driver created
+2025-09-15 17:10:14 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Chrome driver created
+2025-09-15 17:10:16 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Chrome driver created
+2025-09-15 17:10:16 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Chrome driver created
+2025-09-15 17:10:16 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Chrome driver created
+2025-09-15 17:10:16 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Chrome driver created
+2025-09-15 17:10:19 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialized and Browser maximized
+2025-09-15 17:10:19 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - WebDriver instance is created.
+2025-09-15 17:10:19 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ActionDriver initialized for thread:40
+2025-09-15 17:10:19 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver initialized and Browser maximized
+2025-09-15 17:10:19 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is created.
+2025-09-15 17:10:19 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ActionDriver initialized for thread:39
+2025-09-15 17:10:19 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver instance is closed.
+2025-09-15 17:10:19 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver instance is closed.
+2025-09-15 17:10:19 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Webdriver initialized and Browser maximized
+2025-09-15 17:10:19 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - WebDriver instance is created.
+2025-09-15 17:10:19 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - ActionDriver initialized for thread:44
+2025-09-15 17:10:19 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with name: username
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Entered text on: Element with name: username orangehrm_bnica
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with name: password
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Entered text on: Element with name: password YukiMotan1@
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Login
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Clicked an element: Element with text: Login
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialized and Browser maximized
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - WebDriver instance is created.
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialized for thread:41
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with name: username
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver initialized and Browser maximized
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - WebDriver instance is created.
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ActionDriver initialized for thread:42
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver initialized and Browser maximized
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - WebDriver instance is created.
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ActionDriver initialized for thread:43
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Entered text on: Element with name: username admin
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Applied the border with color greento element Element with name: username
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with name: password
+2025-09-15 17:10:20 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with name: username
+2025-09-15 17:10:21 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Entered text on: Element with name: password admin
+2025-09-15 17:10:21 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Entered text on: Element with name: username orangehrm_bnica
+2025-09-15 17:10:21 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Entered text on: Element with name: username orangehrm_bnica
+2025-09-15 17:10:21 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Applied the border with color greento element Element with name: password
+2025-09-15 17:10:21 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with name: password
+2025-09-15 17:10:21 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with text: Login
+2025-09-15 17:10:21 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Clicked an element: Element with text: Login
+2025-09-15 17:10:21 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Entered text on: Element with name: password YukiMotan1@
+2025-09-15 17:10:21 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Entered text on: Element with name: password YukiMotan1@
+2025-09-15 17:10:21 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: Login
+2025-09-15 17:10:21 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Applied the border with color greento element Element with text: Login
+2025-09-15 17:10:21 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Clicked an element: Element with text: Login
+2025-09-15 17:10:21 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Clicked an element: Element with text: Login
+2025-09-15 17:10:22 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: PIM
+2025-09-15 17:10:23 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with text: Invalid credent...
+2025-09-15 17:10:23 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Texts are matching: Invalid credentials equals Invalid credentials
+2025-09-15 17:10:23 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed.
+2025-09-15 17:10:24 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Applied the border with color greento element Element with locator: By.xpath: //div[@class='oxd-brand-banner']//img
+2025-09-15 17:10:24 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: Admin
+2025-09-15 17:10:24 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Element is displayed: Element with locator: By.xpath: //div[@class='oxd-brand-banner']//img
+2025-09-15 17:10:24 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Element is displayed: Element with text: Admin
+2025-09-15 17:10:25 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Chrome driver created
+2025-09-15 17:10:26 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Clicked an element: Element with text: PIM
+2025-09-15 17:10:26 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: Admin
+2025-09-15 17:10:26 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with placeholder: Type for hints...
+2025-09-15 17:10:27 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver instance is closed.
+2025-09-15 17:10:27 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Entered text on: Element with placeholder: Type for hints... Bianca
+2025-09-15 17:10:27 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Search
+2025-09-15 17:10:27 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Clicked an element: Element with text: Search
+2025-09-15 17:10:27 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Clicked an element: Element with text: Admin
+2025-09-15 17:10:27 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Abdul
+2025-09-15 17:10:27 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Text is populated for element: Element with text: Abdul
+2025-09-15 17:10:27 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Abdul
+2025-09-15 17:10:27 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Starting DB Connection...
+2025-09-15 17:10:27 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: Organization
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - DB Connection successful!
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Executing query: SELECT emp_firstname, emp_middle_name, emp_lastname FROM hs_hr_employee WHERE employee_id =1
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Query executed successfully
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Employee Data Fetched: {firstName=Bianca, lastName=Nica, middleName=}
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Bianca
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Text is populated for element: Element with text: Bianca
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Nica
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Text is populated for element: Element with text: Nica
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Webdriver instance is closed.
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialized and Browser maximized
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - WebDriver instance is created.
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialized for thread:41
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with name: username
+2025-09-15 17:10:28 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Entered text on: Element with name: username admin
+2025-09-15 17:10:29 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with name: password
+2025-09-15 17:10:29 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Entered text on: Element with name: password 
+2025-09-15 17:10:29 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with text: Login
+2025-09-15 17:10:29 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Clicked an element: Element with text: Login
+2025-09-15 17:10:29 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Chrome driver created
+2025-09-15 17:10:29 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: General Informa...
+2025-09-15 17:10:29 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with text: Required
+2025-09-15 17:10:29 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Element is displayed: Element with text: General Informa...
+2025-09-15 17:10:29 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Element is displayed: Element with text: Required
+2025-09-15 17:10:31 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: General Informa...
+2025-09-15 17:10:31 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Text is populated for element: Element with text: General Informa...
+2025-09-15 17:10:31 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver instance is closed.
+2025-09-15 17:10:32 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Chrome driver created
+2025-09-15 17:10:33 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed.
+2025-09-15 17:10:33 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Webdriver initialized and Browser maximized
+2025-09-15 17:10:33 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - WebDriver instance is created.
+2025-09-15 17:10:33 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - ActionDriver initialized for thread:44
+2025-09-15 17:10:33 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with name: username
+2025-09-15 17:10:33 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Entered text on: Element with name: username orangehrm_bnica
+2025-09-15 17:10:33 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Chrome driver created
+2025-09-15 17:10:33 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with name: password
+2025-09-15 17:10:34 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Entered text on: Element with name: password YukiMotan1@
+2025-09-15 17:10:34 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Login
+2025-09-15 17:10:34 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Clicked an element: Element with text: Login
+2025-09-15 17:10:34 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver initialized and Browser maximized
+2025-09-15 17:10:34 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - WebDriver instance is created.
+2025-09-15 17:10:34 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ActionDriver initialized for thread:43
+2025-09-15 17:10:35 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with name: username
+2025-09-15 17:10:35 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Entered text on: Element with name: username orangehrm_bnica
+2025-09-15 17:10:35 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with name: password
+2025-09-15 17:10:35 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Entered text on: Element with name: password YukiMotan1@
+2025-09-15 17:10:35 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: Login
+2025-09-15 17:10:35 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Clicked an element: Element with text: Login
+2025-09-15 17:10:36 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: PIM
+2025-09-15 17:10:36 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialized and Browser maximized
+2025-09-15 17:10:36 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - WebDriver instance is created.
+2025-09-15 17:10:36 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialized for thread:41
+2025-09-15 17:10:36 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with name: username
+2025-09-15 17:10:36 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Entered text on: Element with name: username 
+2025-09-15 17:10:36 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with name: password
+2025-09-15 17:10:37 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Entered text on: Element with name: password admin123
+2025-09-15 17:10:37 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with text: Login
+2025-09-15 17:10:37 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Clicked an element: Element with text: Login
+2025-09-15 17:10:37 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with text: Required
+2025-09-15 17:10:37 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Element is displayed: Element with text: Required
+2025-09-15 17:10:37 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: Admin
+2025-09-15 17:10:38 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Element is displayed: Element with text: Admin
+2025-09-15 17:10:38 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Clicked an element: Element with text: PIM
+2025-09-15 17:10:39 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: Admin
+2025-09-15 17:10:39 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with placeholder: Type for hints...
+2025-09-15 17:10:39 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed.
+2025-09-15 17:10:39 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Entered text on: Element with placeholder: Type for hints... Test
+2025-09-15 17:10:39 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Search
+2025-09-15 17:10:39 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Clicked an element: Element with text: Search
+2025-09-15 17:10:40 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Chrome driver created
+2025-09-15 17:10:40 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Abdul
+2025-09-15 17:10:40 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Text is populated for element: Element with locator: By.xpath: //div[@class='oxd-table-card']/div/div[3]
+2025-09-15 17:10:40 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Test Adhsc
+2025-09-15 17:10:40 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Starting DB Connection...
+2025-09-15 17:10:40 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - DB Connection successful!
+2025-09-15 17:10:40 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Executing query: SELECT emp_firstname, emp_middle_name, emp_lastname FROM hs_hr_employee WHERE employee_id =2
+2025-09-15 17:10:40 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Query executed successfully
+2025-09-15 17:10:40 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Employee Data Fetched: {firstName=Test, lastName=Ads, middleName=Adhsc}
+2025-09-15 17:10:40 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Test Adhsc
+2025-09-15 17:10:40 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Clicked an element: Element with text: Admin
+2025-09-15 17:10:40 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Text is populated for element: Element with text: Test Adhsc
+2025-09-15 17:10:40 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Ads
+2025-09-15 17:10:41 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Text is populated for element: Element with text: Ads
+2025-09-15 17:10:41 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: Add
+2025-09-15 17:10:41 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Webdriver instance is closed.
+2025-09-15 17:10:42 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Clicked an element: Element with text: Add
+2025-09-15 17:10:42 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Chrome driver created
+2025-09-15 17:10:42 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: Add User
+User R...
+2025-09-15 17:10:42 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Element is displayed: Element with text: Add User
+User R...
+2025-09-15 17:10:43 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialized and Browser maximized
+2025-09-15 17:10:43 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - WebDriver instance is created.
+2025-09-15 17:10:43 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialized for thread:41
+2025-09-15 17:10:43 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with name: username
+2025-09-15 17:10:43 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Entered text on: Element with name: username orangehrm_bnica
+2025-09-15 17:10:43 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with name: password
+2025-09-15 17:10:44 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Entered text on: Element with name: password YukiMotan1@
+2025-09-15 17:10:44 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with text: Login
+2025-09-15 17:10:44 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Clicked an element: Element with text: Login
+2025-09-15 17:10:45 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver instance is closed.
+2025-09-15 17:10:45 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Webdriver initialized and Browser maximized
+2025-09-15 17:10:45 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - WebDriver instance is created.
+2025-09-15 17:10:45 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - ActionDriver initialized for thread:44
+2025-09-15 17:10:45 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with name: username
+2025-09-15 17:10:45 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with text: Admin
+2025-09-15 17:10:45 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Element is displayed: Element with text: Admin
+2025-09-15 17:10:46 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Entered text on: Element with name: username orangehrm_bnica
+2025-09-15 17:10:46 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with name: password
+2025-09-15 17:10:46 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Chrome driver created
+2025-09-15 17:10:46 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Entered text on: Element with name: password YukiMotan1@
+2025-09-15 17:10:46 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with text: Bianca Nica
+2025-09-15 17:10:46 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Login
+2025-09-15 17:10:47 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Clicked an element: Element with text: Bianca Nica
+2025-09-15 17:10:47 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Clicked an element: Element with text: Login
+2025-09-15 17:10:47 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Applied the border with color greento element Element with text: Logout
+2025-09-15 17:10:48 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Clicked an element: Element with class named: oxd-userdropdown-link
+2025-09-15 17:10:49 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: PIM
+2025-09-15 17:10:49 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver initialized and Browser maximized
+2025-09-15 17:10:49 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - WebDriver instance is created.
+2025-09-15 17:10:49 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ActionDriver initialized for thread:43
+2025-09-15 17:10:49 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with name: username
+2025-09-15 17:10:49 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Entered text on: Element with name: username orangehrm_bnica
+2025-09-15 17:10:50 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with name: password
+2025-09-15 17:10:50 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Entered text on: Element with name: password YukiMotan1@
+2025-09-15 17:10:50 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: Login
+2025-09-15 17:10:50 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Clicked an element: Element with text: Login
+2025-09-15 17:10:50 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed.
+2025-09-15 17:10:50 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Clicked an element: Element with text: PIM
+2025-09-15 17:10:51 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with placeholder: Type for hints...
+2025-09-15 17:10:51 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Entered text on: Element with placeholder: Type for hints... Abdul
+2025-09-15 17:10:51 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Search
+2025-09-15 17:10:51 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Clicked an element: Element with text: Search
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: Admin
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Element is displayed: Element with text: Admin
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Abdul
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Text is populated for element: Element with text: Abdul
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Abdul
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Starting DB Connection...
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - DB Connection successful!
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Executing query: SELECT emp_firstname, emp_middle_name, emp_lastname FROM hs_hr_employee WHERE employee_id =3
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Query executed successfully
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Employee Data Fetched: {firstName=Abdul, lastName=Cos, middleName=}
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Abdul
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Text is populated for element: Element with text: Abdul
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: Admin
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Applied the border with color greento element Element with text: Cos
+2025-09-15 17:10:52 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Text is populated for element: Element with text: Cos
+2025-09-15 17:10:53 [TestNG-test-OrangeHRMTest-6] INFO  BaseClass - Webdriver instance is closed.
+2025-09-15 17:10:53 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Clicked an element: Element with text: Admin
+2025-09-15 17:10:54 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: -- Select --
+2025-09-15 17:10:54 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with text: Search
+2025-09-15 17:10:54 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Clicked an element: Element with text: Search
+2025-09-15 17:10:54 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Applied the border with color greento element Element with class named: oxd-table
+2025-09-15 17:10:54 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Element is displayed: Element with class named: oxd-table
+2025-09-15 17:10:55 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver instance is closed.

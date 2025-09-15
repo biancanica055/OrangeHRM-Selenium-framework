@@ -27,7 +27,7 @@ public class HomePage {
         this.actionDriver = new ActionDriver(driver);
     }*/
 
-    public HomePage(WebDriver driver){
+    public HomePage(WebDriver driver) {
         this.actionDriver = BaseClass.getActionDriver();
 
     }
@@ -46,52 +46,66 @@ public class HomePage {
         actionDriver.click(pimTab);
     }
 
-    public void employeeSearch(String value) throws IOException {
-        actionDriver.enterText(employeeSearch,value);
-        actionDriver.click(searchButton);
-        actionDriver.scrollToElement(emplFirstAndMiddleName);
+    // Wait for employee name to be fully populated
+    public void waitForEmployeeNameToBePopulated() {
+        actionDriver.waitForTextToBePopulated(emplFirstAndMiddleName, 10);
     }
 
-    //Verify employee's first and middle name
-    // sa nu uit sa readaug String emplFirstAndMiddleNameFromDB la param
-    public boolean verifyEmployeeFirstAndMiddleName(String expected) throws InterruptedException {
-        String actual = actionDriver.getText(emplFirstAndMiddleName);
+    // Refactored verify method for first + middle name
+    public boolean verifyEmployeeFirstAndMiddleName(String expected) {
+        String actual = actionDriver.getText(emplFirstAndMiddleName, 10);
 
         System.out.println("DB expected raw: >" + expected + "<");
         System.out.println("UI actual raw:   >" + actual + "<");
 
-        // show char codes
-        for (char c : actual.toCharArray()) {
-            System.out.print((int)c + " ");
-        }
-        System.out.println();
-        for (char c : expected.toCharArray()) {
-            System.out.print((int)c + " ");
-        }
-        System.out.println();
+        String normalizedExpected = normalizeString(expected);
+        String normalizedActual = normalizeString(actual);
 
-        // Normalize both strings: trim, collapse multiple spaces, remove invisible chars
+        System.out.println("Normalized expected: >" + normalizedExpected + "<");
+        System.out.println("Normalized actual:   >" + normalizedActual + "<");
+
+        return normalizedActual.equalsIgnoreCase(normalizedExpected);
+    }
+
+    // Normalize string utility
+    private String normalizeString(String str) {
+        if (str == null) return "";
+        return str.trim()
+                .replaceAll("\\s+", " ")          // multiple spaces -> single space
+                .replace("\u00A0", " ")           // non-breaking spaces
+                .replaceAll("[\\u200B-\\u200D]", ""); // zero-width chars
+    }
+
+    // Refactored employee search with wait
+    public void employeeSearch(String value) throws IOException {
+        actionDriver.enterText(employeeSearch, value);
+        actionDriver.click(searchButton);
+        waitForEmployeeNameToBePopulated();
+        actionDriver.scrollToElement(emplFirstAndMiddleName);
+    }
+
+    // Refactored method to get full first+middle name from DB safely
+    public static String buildFirstAndMiddleName(String firstName, String middleName) {
+        if (middleName == null || middleName.isEmpty()) {
+            return firstName;
+        }
+        return firstName + " " + middleName;
+    }
+
+    // Verifică dacă last name-ul angajatului din UI corespunde cu cel așteptat
+    public boolean verifyEmployeeLastName(String expected) throws IOException {
+        String actual = actionDriver.getText(emplLastName, 5);
+        System.out.println("DB expected raw: >" + expected + "<");
+        System.out.println("UI actual raw:   >" + actual + "<");
+
+        // Normalizare (trim, spații multiple, caractere invizibile)
         String normalizedExpected = normalizeString(expected);
         String normalizedActual = normalizeString(actual);
 
         return normalizedActual.equalsIgnoreCase(normalizedExpected);
     }
 
-    private String normalizeString(String str) {
-        if (str == null) return "";
-        // trim, replace multiple spaces with single, remove non-breaking spaces
-        return str.trim()
-                .replaceAll("\\s+", " ")     // multiple spaces -> 1 space
-                .replace("\u00A0", " ")      // non-breaking space
-                .replaceAll("[\\u200B-\\u200D]", ""); // zero-width chars
-    }
-
-    public boolean verifyEmployeeLastName(String expected) {
-        String actual = actionDriver.getText(emplLastName);
-        return normalizeString(actual).equalsIgnoreCase(normalizeString(expected));
-    }
-
-
+    // Logout din aplicație
     public void logout() throws IOException {
         actionDriver.click(userIdButton);
         actionDriver.click(logoutButton);

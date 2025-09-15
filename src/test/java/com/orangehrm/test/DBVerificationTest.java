@@ -25,48 +25,45 @@ public class DBVerificationTest extends BaseClass{
     }
 
     @Test(dataProvider="EmployeeVerificationDB", dataProviderClass = DataProviders.class)
-    public void verifyEmployeeNameFromDB(String emplID, String empName) throws IOException, InterruptedException {
+    public void verifyEmployeeNameFromDB(String emplID, String empName) throws IOException {
 
-//        SoftAssert softAssert = new SoftAssert(); //not thread safe only like this -- implementing threadlocal in baseclass
         SoftAssert softAssert = getSoftAssert();
 
         ExtentManager.logStep("Logging with Admin Credentials");
         loginPage.login(prop.getProperty("username"), prop.getProperty("password"));
+
         ExtentManager.logStep("Click on PIM tab");
         homePage.clickOnPIM();
-        ExtentManager.logStep("Searching for the employee");
-        homePage.employeeSearch(empName);
-        ExtentManager.logStep("Getting employee's name from DB");
 
-        String employee_id = emplID;
-        //Fetching the data into a map
-        Map<String,String> employeeDetails = DBConnection.getEmployeeDetails(employee_id);
+        ExtentManager.logStep("Searching for the employee");
+        homePage.employeeSearch(empName);  // aici se așteaptă textul să fie populat
+
+        ExtentManager.logStep("Getting employee's name from DB");
+        Map<String,String> employeeDetails = DBConnection.getEmployeeDetails(emplID);
         String emplFirstName = employeeDetails.get("firstName");
         String emplMiddleName = employeeDetails.get("middleName");
         String emplLastName = employeeDetails.get("lastName");
 
-        String emplFirstAndMiddleName;
-        if (emplMiddleName == null || emplMiddleName.isEmpty()) {
-            emplFirstAndMiddleName = emplFirstName; // only the first name
-        } else {
-            emplFirstAndMiddleName = emplFirstName + " " + emplMiddleName; // exactly like in the UI
-        }
-        //concatenate
+        // Folosim metoda utilitară pentru concatenare first + middle
+        String emplFirstAndMiddleName = HomePage.buildFirstAndMiddleName(emplFirstName, emplMiddleName);
 
         ExtentManager.logStep("Verifying employee's first and middle name");
-        softAssert.assertTrue(homePage.verifyEmployeeFirstAndMiddleName(emplFirstAndMiddleName),"First name and middle name are not matching.");
+        softAssert.assertTrue(
+                homePage.verifyEmployeeFirstAndMiddleName(emplFirstAndMiddleName),
+                "First name and middle name are not matching."
+        );
         ExtentManager.logStep("Validation successful!");
 
         ExtentManager.logStep("Verifying employee's last name...");
-        softAssert.assertTrue(homePage.verifyEmployeeLastName(emplLastName),"Last name isn't matching");
+        softAssert.assertTrue(
+                homePage.verifyEmployeeLastName(emplLastName),
+                "Last name isn't matching"
+        );
         ExtentManager.logStep("Validation successful!");
 
         ExtentManager.logStep("DB Validation Completed");
 
-        softAssert.assertAll(); //mandatory for getting all the asserts info
-
-
-
-
+        softAssert.assertAll();
     }
+
 }

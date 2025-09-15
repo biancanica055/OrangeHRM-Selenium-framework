@@ -68,7 +68,7 @@ public class AdminTab extends BaseClass {
 
     public String getGeneralInformationTitle() {
         By title = By.cssSelector(".orangehrm-card-container h6");
-        return actionDriver.getText(title);
+        return actionDriver.getText(title, 3);
     }
 
 

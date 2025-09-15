@@ -40,7 +40,7 @@ public class LoginPage extends BaseClass {
     }
 
     public String getErrorMessageText(){
-        return actionDriver.getText(errorMessage);
+        return actionDriver.getText(errorMessage, 5);
     }
 
     public boolean verifyErrorMessage(String expectedError){
