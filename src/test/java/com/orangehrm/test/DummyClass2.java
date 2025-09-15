@@ -7,6 +7,7 @@ import org.testng.annotations.Test;
 public class DummyClass2 extends BaseClass {
     @Test
     public void dummyTest(){
+        //Test check
         //ExtentManager.startTest("DummyTes2 Test");
         String title = getDriver().getTitle();
         ExtentManager.logStep("Verifying title.");
